@@ -29,7 +29,7 @@ The installer is not signed with a code-signing certificate. At the first run Wi
 
 ### macOS
 
-Double-click `PRDmethod_1.0.pkg`. The installer is not signed or notarized by Apple, so macOS blocks it the first time it is opened. It is allowed once:
+Double-click `PRDmethod_1.0.pkg`. **The installer is not signed or notarized by Apple, so macOS blocks it the first time it is opened. It is allowed once:**
 
 1. Double-click the file. macOS says that it cannot verify it: click "Done".
 2. Open System Settings, then Privacy & Security, and scroll down to Security: the message names the file. Click "Open Anyway".
